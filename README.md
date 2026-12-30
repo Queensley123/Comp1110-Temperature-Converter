@@ -69,6 +69,6 @@ Course notes and assignments.
 
 [https://docs.pytest.org/](https://docs.pytest.org/)
 
-ChatGPT was used to assist with project planning, Python code, testing, and documentation.
+App generated using Google AI Studio
 
 Google AI Studio is the planned platform for generating the interactive application.
