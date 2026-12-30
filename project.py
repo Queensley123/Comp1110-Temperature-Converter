@@ -37,7 +37,7 @@ def kelvin_to_fahrenheit(kelvin):
 
 
 def validate_temperature(temperature, unit):
-    """Check whether a temperature and its unit are valid."""
+    """Check whether the temperature and unit are valid."""
     if not isinstance(temperature, (int, float)):
         return False
 
@@ -46,16 +46,19 @@ def validate_temperature(temperature, unit):
 
     if unit == "C":
         return temperature >= -273.15
+
     elif unit == "F":
         return temperature >= -459.67
+
     elif unit == "K":
         return temperature >= 0
+
     else:
         return False
 
 
 def convert_temperature(temperature, from_unit, to_unit):
-    """Convert a temperature between supported units."""
+    """Perform the correct temperature conversion."""
     if not validate_temperature(temperature, from_unit):
         raise ValueError("Invalid temperature.")
 
@@ -65,7 +68,7 @@ def convert_temperature(temperature, from_unit, to_unit):
     if from_unit == to_unit:
         return temperature
 
-    if from_unit == "C" and to_unit == "F":
+    elif from_unit == "C" and to_unit == "F":
         return celsius_to_fahrenheit(temperature)
 
     elif from_unit == "F" and to_unit == "C":
@@ -85,7 +88,7 @@ def convert_temperature(temperature, from_unit, to_unit):
 
 
 def format_result(temperature, unit):
-    """Format the result to two decimal places."""
+    """Display the temperature to two decimal places."""
     if unit == "K":
         return f"{temperature:.2f} K"
 
@@ -93,37 +96,54 @@ def format_result(temperature, unit):
 
 
 def main():
-    """Run the interactive temperature converter."""
+    """Allow the user to convert temperatures or exit."""
     print("Welcome to TempConvert!")
-    print("C - Celsius")
-    print("F - Fahrenheit")
-    print("K - Kelvin")
 
     while True:
-        user_input = input(
-            "\nEnter temperature (or Q to quit): "
-        ).strip()
+        print("\n--- Temperature Converter ---")
+        print("1. Celsius to Fahrenheit")
+        print("2. Fahrenheit to Celsius")
+        print("3. Celsius to Kelvin")
+        print("4. Kelvin to Celsius")
+        print("5. Fahrenheit to Kelvin")
+        print("6. Kelvin to Fahrenheit")
+        print("7. Exit")
 
-        if user_input.upper() == "Q":
+        choice = input("Choose an option: ").strip()
+
+        if choice == "7":
             print("Thank you for using TempConvert!")
             break
 
+        conversions = {
+            "1": ("C", "F"),
+            "2": ("F", "C"),
+            "3": ("C", "K"),
+            "4": ("K", "C"),
+            "5": ("F", "K"),
+            "6": ("K", "F")
+        }
+
+        if choice not in conversions:
+            print("Please choose a number from 1 to 7.")
+            continue
+
         try:
-            temperature = float(user_input)
+            temperature = float(input("Enter temperature: "))
 
-            from_unit = input(
-                "Convert from (C/F/K): "
-            ).strip().upper()
-
-            to_unit = input(
-                "Convert to (C/F/K): "
-            ).strip().upper()
+            from_unit, to_unit = conversions[choice]
 
             result = convert_temperature(
                 temperature, from_unit, to_unit
             )
 
-            print("Result:", format_result(result, to_unit))
+            print("Original:", format_result(
+                temperature, from_unit
+            ))
+
+            print("Converted:", format_result(
+                result, to_unit
+            ))
 
         except ValueError as error:
             print("Error:", error)
