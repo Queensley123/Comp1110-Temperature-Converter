@@ -8,11 +8,11 @@
 
 ## Description
 
-TempConvert is an app created using Python to help users convert temperatures between Celsius, Fahrenheit, and Kelvin. Temperature conversion is useful in everyday activities such as travelling, cooking, checking weather conditions, and performing scientific calculations. This application makes it easier for users to convert temperatures without having to remember the different mathematical formulas.
+TempConvert is an app written in Python that helps the user to change the temperature from Celsius, Fahrenheit and Kelvin. Temperature conversions are used in everyday life when travelling, cooking, looking at the weather and doing some science equations. This application allows the user to change the temperature without having to know what the actual maths formula is.
 
-Users can enter a temperature, select the original temperature unit, and select the unit they would like to convert it to. The program uses the appropriate mathematical formula to calculate the temperature and displays the result to two decimal places.
+All the user does is put in the temperature, choose which type of temperature it is and then choose what they want to change it into. The program will then work out the answer and give it back to the user to 2 decimal places.
 
-The application also checks for invalid inputs, such as letters, unsupported temperature units, and temperatures below absolute zero. Instead of crashing, the program displays an error message. TempConvert is aimed towards students, travellers, and anyone who needs a simple and reliable way to convert temperatures.
+If the user puts in something incorrect like letters or a wrong temp type or below absolute zero then the program will give an error message rather than crash. This program is aimed at students, travellers and anyone else that wants a simple but effective way of converting temperatures.
 
 ## The files
 
