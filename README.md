@@ -1,6 +1,6 @@
 # TempConvert
 
-#### Interactive app: [Insert Google AI Studio app URL]
+#### Interactive app: TempConvert, https://ai.studio/apps/3f5f82c8-d565-443a-81bc-b34293939135
 
 #### Individual Project: Queensley Okorie - COMP 1110, Fall 2026
 
