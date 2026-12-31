@@ -71,4 +71,3 @@ Course notes and assignments.
 
 App generated using Google AI Studio
 
-Google AI Studio is the planned platform for generating the interactive application.
