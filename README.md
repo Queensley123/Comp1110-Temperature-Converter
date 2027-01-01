@@ -4,7 +4,7 @@
 
 #### Individual Project: Queensley Okorie - COMP 1110, Fall 2026
 
-#### Repository: [Insert GitHub repository URL]
+#### Repository: https://github.com/Queensley123/Comp1110-Temperature-Converter
 
 ## Description
 
