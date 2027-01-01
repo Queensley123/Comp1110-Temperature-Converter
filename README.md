@@ -59,7 +59,7 @@ The application does not save previous temperature conversions or provide real-t
 
 ## Individual contributions
 
-Queensley Okorie - Individual project covering `celsius_to_fahrenheit()`, `fahrenheit_to_celsius()`, `celsius_to_kelvin()`, `kelvin_to_celsius()`, `fahrenheit_to_kelvin()`, `kelvin_to_fahrenheit()`, `validate_temperature()`, `convert_temperature()`, `format_result()`, `main()`, corresponding pytest tests, and project documentation, with AI assistance as disclosed below.
+Queensley Okorie - Individual project covering `celsius_to_fahrenheit()`, `fahrenheit_to_celsius()`, `celsius_to_kelvin()`, `kelvin_to_celsius()`, `fahrenheit_to_kelvin()`, `kelvin_to_fahrenheit()`, `validate_temperature()`, `convert_temperature()`, `format_result()`, `main()`, corresponding pytest tests, and project documentation.
 
 ## Sources
 
