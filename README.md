@@ -63,8 +63,6 @@ Queensley Okorie - Individual project covering `celsius_to_fahrenheit()`, `fahre
 
 ## Sources
 
-Course notes and assignments.
-
 [https://www.python.org/](https://www.python.org/)
 
 [https://docs.pytest.org/](https://docs.pytest.org/)
